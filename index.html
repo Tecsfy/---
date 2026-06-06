@@ -1,104 +1,505 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xbox</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="Assets/xbox360.webp">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Performance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.cdnfonts.com/css/gilroy-free" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div id="main-div">
-        <nav class="nav-container">
-            <img src="Assets/logo.webp" alt="">
-            <div class="menu">
-                <a href="#hero">Home</a>
-                <a href="#about">About</a>
-                <a href="#games">Games</a>
-            </div>
-            <img id="logotipo" src="Assets/menu.png" alt="Menu Icon">
-        </nav>
 
-        <div class="hero" id="hero">
-            <h1>XBOX</h1>
-            <img id="xbox360" src="Assets/xbox360.webp" alt="Xbox360">
-            <img id="rewards" src="Assets/controleXbox.webp" alt="Rewards">
-            <img id="controle" src="Assets/controleXbox.webp" alt="Controle">
+  <header class="header" id="header">
+    <div class="nav__progress-bar" id="navProgress"></div>
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo">
+        <img src="Assets/logo.png" alt="Logo" class="nav__logo-img">
+        <div class="logo-text">
+          <span class="logo-alpha">ALPHA</span>
+          <span class="logo-sub">Performance</span>
         </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__list" id="navList">
+        <li><a href="#hero" class="nav__link active">Início</a></li>
+        <li><a href="#academia" class="nav__link">Academia</a></li>
+        <li><a href="#modalidades" class="nav__link">Modalidades</a></li>
+        <li><a href="#planos" class="nav__link">Planos</a></li>
+        <li><a href="#contato" class="nav__link">Contato</a></li>
+      </ul>
+      <a href="#planos" class="btn btn-primary nav__cta">Treine Agora</a>
+    </nav>
+  </header>
 
-        <div class="two" id="about">
-            <div class="left-side"></div>
-            <div class="right-side">
-                <h2>Xbox Console</h2>
-                <p>Xbox is a gaming brand created by Microsoft, launched in 2001. It includes consoles, games, and online services like Xbox Live and Game Pass, delivering high-performance gaming and entertainment.</p>
-            </div>
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero">
+    <div class="hero__bg-left"></div>
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <p class="hero__tagline">FORÇA &bull; FOCO &bull; RESULTADO</p>
+        <h1 class="hero__title">
+          AQUI É ONDE VOCÊ<br>
+          COMEÇA A<br>
+          <span class="accent">MUDAR DE VERDADE.</span>
+        </h1>
+        <div class="hero__title-line"></div>
+        <p class="hero__desc">
+          Equipamentos em dia, professores atenciosos e um ambiente que te dá vontade de vir todo dia. É simples assim.
+        </p>
+        <div class="hero__actions">
+          <a href="#planos" class="btn btn-primary">Quero Começar &rarr;</a>
+          <a href="#academia" class="btn btn-outline">Ver a Academia</a>
         </div>
-
-        <div class="three" id="games">
-            <div class="card">
-                <img src="Assets/gears.jpeg" alt="" loading="lazy">
-                <h2>Gears of War</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/halo.jpeg" alt="" loading="lazy">
-                <h2>Halo Guardians</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/forza.jpeg" alt="" loading="lazy">
-                <h2>Forza Horizon</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/fable.jpg" alt="" loading="lazy">
-                <h2>Fable</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/ninja.jpeg" alt="" loading="lazy">
-                <h2>Ninja Gaiden</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/ori.jpg" alt="" loading="lazy">
-                <h2>Ori</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/sea.jpeg" alt="" loading="lazy">
-                <h2>Sea of Thieves</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/sunset.webp" alt="" loading="lazy">
-                <h2>Sunset Overdrive</h2>
-                <button>Buy Now</button>
-            </div>
-
-            <div class="card">
-                <img src="Assets/halo_infinite.webp" alt="" loading="lazy">
-                <h2>Halo Infinite</h2>
-                <button>Buy Now</button>
-            </div>
+      </div>
+      <div class="hero__image-wrap">
+        <div class="hero-slide active">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1400&h=900&fit=crop&crop=top&q=90" alt="Atleta de frente" class="hero-img">
         </div>
-
-        <footer>
-            <img src="Assets/footer.png" alt="" loading="lazy">
-        </footer>
+        <div class="hero-slide">
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=1400&h=900&fit=crop&q=90" alt="Academia" class="hero-img">
+        </div>
+        <div class="hero-slide">
+          <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=1400&h=900&fit=crop&q=90" alt="Treino intenso" class="hero-img">
+        </div>
+        <div class="hero-slide">
+          <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=1400&h=900&fit=crop&q=90" alt="Resultado" class="hero-img">
+        </div>
+        <div class="hero-slide">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=1400&h=900&fit=crop&q=90" alt="Musculação" class="hero-img">
+        </div>
+      </div>
     </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="./script.js"></script>
+  </section>
+
+  <!-- ===================== ACADEMIA ===================== -->
+  <section id="academia" class="academia">
+    <div class="academia__inner container">
+      <div class="academia__content">
+        <span class="label">A Academia</span>
+        <h2 class="section-title">UMA ACADEMIA FEITA<br>PRA QUEM TREINA DE VERDADE.</h2>
+        <p class="section-desc academia-desc">
+          Aqui você encontra tudo que precisa pra treinar bem. Espaço amplo, aparelhos sempre em dia e professores que realmente querem ver você evoluir — não só te ver entrar pela porta.
+        </p>
+        <ul class="academia__features">
+          <li>
+            <span class="academia__feat-dot"></span>
+            Mais de 30 equipamentos sempre conservados
+          </li>
+          <li>
+            <span class="academia__feat-dot"></span>
+            Área funcional e de musculação separadas
+          </li>
+          <li>
+            <span class="academia__feat-dot"></span>
+            Vestiários completos com sauna
+          </li>
+          <li>
+            <span class="academia__feat-dot"></span>
+            Acompanhamento desde o primeiro dia
+          </li>
+        </ul>
+        <a href="#planos" class="btn btn-primary" style="margin-top:8px;">Ver os Planos &rarr;</a>
+      </div>
+      <div class="academia__image-wrap">
+        <div class="carousel">
+          <div class="carousel__track">
+            <div class="carousel__slide" style="background:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&h=500&fit=crop&q=85') center/cover no-repeat;"></div>
+            <div class="carousel__slide" style="background:url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=900&h=500&fit=crop&q=85') center/cover no-repeat;"></div>
+            <div class="carousel__slide" style="background:url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=900&h=500&fit=crop&q=85') center/cover no-repeat;"></div>
+            <div class="carousel__slide" style="background:url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900&h=500&fit=crop&q=85') center/cover no-repeat;"></div>
+          </div>
+          <button class="carousel__btn carousel__btn--prev" aria-label="Anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="carousel__btn carousel__btn--next" aria-label="Próximo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="carousel__dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MODALIDADES ===================== -->
+  <section id="modalidades" class="modalidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Modalidades</span>
+        <h2 class="section-title">CADA UM TREINA DO SEU JEITO</h2>
+      </div>
+      <div class="modalidades__grid">
+        <div class="mod-card">
+          <div class="mod-img mod-img--musc">
+            <img class="mod-img__bg" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&h=300&fit=crop&q=80" alt="Musculação">
+          </div>
+          <div class="mod-card__body">
+            <h3>Musculação</h3>
+            <p>Ganhe força, músculo e disposição pra vida toda</p>
+          </div>
+        </div>
+        <div class="mod-card">
+          <div class="mod-img mod-img--hit">
+            <img class="mod-img__bg" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&h=300&fit=crop&q=80" alt="HIT">
+          </div>
+          <div class="mod-card__body">
+            <h3>HIT</h3>
+            <p>Treino intenso, queima gordura e sai rápido</p>
+          </div>
+        </div>
+        <div class="mod-card">
+          <div class="mod-img mod-img--func">
+            <img class="mod-img__bg" src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500&h=300&fit=crop&q=80" alt="Funcional">
+          </div>
+          <div class="mod-card__body">
+            <h3>Funcional</h3>
+            <p>Mobilidade, resistência e um corpo que funciona de verdade</p>
+          </div>
+        </div>
+        <div class="mod-card">
+          <div class="mod-img mod-img--pil">
+            <img class="mod-img__bg" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&h=300&fit=crop&q=80" alt="Pilates">
+          </div>
+          <div class="mod-card__body">
+            <h3>Pilates</h3>
+            <p>Corrija a postura, alivie dores e melhore a qualidade de vida</p>
+          </div>
+        </div>
+        <div class="mod-card">
+          <div class="mod-img mod-img--jiu">
+            <img class="mod-img__bg" src="https://images.unsplash.com/photo-1555597673-b21d5c935865?w=500&h=300&fit=crop&q=80" alt="Jiu-Jitsu">
+          </div>
+          <div class="mod-card__body">
+            <h3>Jiu-Jitsu</h3>
+            <p>Aprenda a se defender e melhore o condicionamento físico</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section id="depoimentos" class="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Depoimentos</span>
+        <h2 class="section-title">QUEM TREINA AQUI SABE.</h2>
+      </div>
+    </div>
+    <div class="dep-carousel-wrap">
+      <div class="dep-track">
+        <!-- set 1 -->
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=220&fit=crop&q=80" alt="Rafael M."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Rafael M.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Eu nunca fui de academia, mas aqui me senti bem desde o primeiro dia. Os professores te tratam pelo nome e a estrutura é muito boa."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=220&fit=crop&q=80" alt="Juliana T."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Juliana T.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Em 6 meses perdi peso, fiquei mais disposta e até meu humor melhorou. Não troco por nada."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=220&fit=crop&q=80" alt="Carlos A."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Carlos A.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Treinei em várias academias antes. Essa aqui é diferente — a equipe realmente acompanha seu progresso."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=220&fit=crop&q=80" alt="Fernanda S."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Fernanda S.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Vim começar do zero e nunca me senti julgada. Todo mundo é bem-vindo aqui, sério."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=400&h=220&fit=crop&q=80" alt="Marcos P."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Marcos P.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Perdi 12kg em 4 meses. Não acreditei quando vi na balança. O acompanhamento fez toda a diferença."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=220&fit=crop&q=80" alt="Aline R."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Aline R.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Gosto do ambiente aqui, não tem aquela pressão. Me sinto à vontade pra treinar no meu ritmo."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=220&fit=crop&q=80" alt="Thiago B."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Thiago B.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Cheguei sem saber nada de treino e hoje me sinto confiante. A evolução aconteceu naturalmente."</p>
+          </div>
+        </div>
+        <!-- set 2 (duplicado para loop infinito) -->
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=220&fit=crop&q=80" alt="Rafael M."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Rafael M.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Eu nunca fui de academia, mas aqui me senti bem desde o primeiro dia. Os professores te tratam pelo nome e a estrutura é muito boa."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=220&fit=crop&q=80" alt="Juliana T."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Juliana T.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Em 6 meses perdi peso, fiquei mais disposta e até meu humor melhorou. Não troco por nada."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=220&fit=crop&q=80" alt="Carlos A."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Carlos A.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Treinei em várias academias antes. Essa aqui é diferente — a equipe realmente acompanha seu progresso."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=220&fit=crop&q=80" alt="Fernanda S."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Fernanda S.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Vim começar do zero e nunca me senti julgada. Todo mundo é bem-vindo aqui, sério."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=400&h=220&fit=crop&q=80" alt="Marcos P."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Marcos P.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Perdi 12kg em 4 meses. Não acreditei quando vi na balança. O acompanhamento fez toda a diferença."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=220&fit=crop&q=80" alt="Aline R."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Aline R.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Gosto do ambiente aqui, não tem aquela pressão. Me sinto à vontade pra treinar no meu ritmo."</p>
+          </div>
+        </div>
+        <div class="dep-card">
+          <div class="dep-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=220&fit=crop&q=80" alt="Thiago B."></div>
+          <div class="dep-card__body">
+            <div class="dep-card__header">
+              <strong class="dep-name">Thiago B.</strong>
+              <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p>"Cheguei sem saber nada de treino e hoje me sinto confiante. A evolução aconteceu naturalmente."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PLANOS ===================== -->
+  <section id="planos" class="planos">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">ENCONTRE O PLANO CERTO PRA VOCÊ.</h2>
+      </div>
+      <div class="planos__grid">
+        <div class="plan-card">
+          <h3 class="plan-card__name">ESSENCIAL</h3>
+          <p class="plan-card__sub">Pra quem quer começar sem complicação</p>
+          <div class="plan-card__price">
+            <span class="price-cur">R$</span>
+            <span class="price-val">159</span>
+            <span class="price-per">/mês</span>
+          </div>
+          <ul class="plan-card__features">
+            <li><span class="check">&#10003;</span> Musculação à vontade</li>
+            <li><span class="check">&#10003;</span> Avaliação física na entrada</li>
+          </ul>
+          <a href="#" class="btn btn-outline plan-btn">Quero esse plano</a>
+        </div>
+
+        <div class="plan-card plan-card--featured">
+          <h3 class="plan-card__name">PERFORMANCE</h3>
+          <p class="plan-card__sub">Pra quem quer resultado de verdade</p>
+          <div class="plan-card__price">
+            <span class="price-cur">R$</span>
+            <span class="price-val">279</span>
+            <span class="price-per">/mês</span>
+          </div>
+          <ul class="plan-card__features">
+            <li><span class="check">&#10003;</span> Musculação</li>
+            <li><span class="check">&#10003;</span> Personal trainer incluso</li>
+            <li><span class="check">&#10003;</span> Avaliação física completa</li>
+            <li><span class="check">&#10003;</span> Acesso liberado o dia todo</li>
+          </ul>
+          <a href="#" class="btn btn-white plan-btn">Quero esse plano</a>
+        </div>
+
+        <div class="plan-card">
+          <h3 class="plan-card__name">PREMIUM</h3>
+          <p class="plan-card__sub">Pra quem quer o pacote completo</p>
+          <div class="plan-card__price">
+            <span class="price-cur">R$</span>
+            <span class="price-val">389</span>
+            <span class="price-per">/mês</span>
+          </div>
+          <ul class="plan-card__features">
+            <li><span class="check">&#10003;</span> Tudo do plano Performance</li>
+            <li><span class="check">&#10003;</span> Aulas coletivas à vontade</li>
+            <li><span class="check">&#10003;</span> Todas as modalidades inclusas</li>
+            <li><span class="check">&#10003;</span> Benefícios exclusivos de membro</li>
+          </ul>
+          <a href="#" class="btn btn-outline plan-btn">Quero esse plano</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="contato" class="footer">
+
+    <!-- Conteúdo principal -->
+    <div class="footer__main container">
+
+      <!-- Marca -->
+      <div class="footer__brand">
+        <a href="#hero" class="footer__brand-logo">
+          <img src="Assets/logo.png" alt="Alpha Performance" class="nav__logo-img">
+          <div class="logo-text">
+            <span class="logo-alpha">ALPHA</span>
+            <span class="logo-sub">Performance</span>
+          </div>
+        </a>
+        <p class="footer__brand-desc">
+          Uma academia de verdade,<br>do jeito que tem que ser.
+        </p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer__social-btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20.06 12 20.06 12 20.06s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navegação -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Navegação</h4>
+        <ul class="footer__links">
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#academia">Academia</a></li>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <!-- Modalidades -->
+      <div class="footer__col">
+        <h4 class="footer__col-title">Modalidades</h4>
+        <ul class="footer__links">
+          <li><a href="#modalidades">Musculação</a></li>
+          <li><a href="#modalidades">HIT</a></li>
+          <li><a href="#modalidades">Funcional</a></li>
+          <li><a href="#modalidades">Pilates</a></li>
+          <li><a href="#modalidades">Jiu-Jitsu</a></li>
+        </ul>
+      </div>
+
+      <!-- Contato -->
+      <div class="footer__col footer__col--contact">
+        <h4 class="footer__col-title">Contato</h4>
+        <ul class="footer__contact-list">
+          <li>
+            <span class="footer__ci">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span>Rua Alfa Performance, 1720<br>São Paulo – SP, 01234-567</span>
+          </li>
+          <li>
+            <span class="footer__ci">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.61 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6.08 6.08l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 17z"/></svg>
+            </span>
+            <span>(11) 98765-4321</span>
+          </li>
+          <li>
+            <span class="footer__ci">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span>contato@alphaperformance.com.br</span>
+          </li>
+          <li>
+            <span class="footer__ci">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <span>Seg–Sex: 06h–22h<br>Sáb: 08h–18h &nbsp;|&nbsp; Dom: 09h–14h</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Rodapé inferior -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2026 Alpha Performance. Todos os direitos reservados.</p>
+        <div class="footer__legal">
+          <a href="#">Política de Privacidade</a>
+          <span class="footer__dot">&middot;</span>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
